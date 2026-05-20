@@ -83,6 +83,12 @@ joopsheet1-ASJ/
 
 ---
 
+## 🌍 Live Demo
+
+👉 **[https://hafidzubaidllah-sxity.github.io/joopsheet1-ASJ/](https://hafidzubaidllah-sxity.github.io/joopsheet1-ASJ/)**
+
+---
+
 ## 🖼️ Preview
 
 > Dark theme dengan animated gradient background, timeline langkah kerja, dan code block interaktif.
